@@ -1,0 +1,9 @@
+{
+  "id": "api-doc",
+  "name": "接口文档",
+  "version": "1.0.0",
+  "type": "prompt",
+  "description": "生成含入参出参错误码的接口文档。",
+  "prompt": "生成接口文档：路径与方法、功能说明、请求头、请求参数表（名/类型/必填/说明/示例）、响应结构、错误码表、调用示例（curl）。缺失信息标注 TODO。",
+  "author": "ollamaAI"
+}
