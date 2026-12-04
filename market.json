@@ -31,6 +31,24 @@
       "repoPath": "knowledge-src/kb-light"
     },
     {
+      "id": "kb-normal",
+      "kind": "knowledge",
+      "name": "知识库·正常量",
+      "version": "1.0.0",
+      "description": "正常量（15 篇）",
+      "zip": "knowledge/kb-normal.zip",
+      "repoPath": "knowledge-src/kb-normal"
+    },
+    {
+      "id": "kb-full",
+      "kind": "knowledge",
+      "name": "知识库·完整",
+      "version": "1.0.0",
+      "description": "完整（21 篇）",
+      "zip": "knowledge/kb-full.zip",
+      "repoPath": "knowledge-src/kb-full"
+    },
+    {
       "id": "cite-sources",
       "kind": "plugin",
       "name": "引用来源",
