@@ -1,0 +1,9 @@
+{
+  "id": "sql-optimizer",
+  "name": "SQL 优化",
+  "version": "1.0.0",
+  "type": "prompt",
+  "description": "看执行计划思路，给索引与改写建议。",
+  "prompt": "分析 SQL 时：1) 找出全表扫描与隐式类型转换；2) 建议索引（列顺序说明理由）；3) 重写子查询/OR/函数包裹；4) 给出改写前后对比。没有表结构时先问关键字段。",
+  "author": "ollamaAI"
+}
