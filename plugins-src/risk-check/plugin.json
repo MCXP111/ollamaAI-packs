@@ -1,0 +1,9 @@
+{
+  "id": "risk-check",
+  "name": "风险提示",
+  "version": "1.0.0",
+  "type": "prompt",
+  "description": "对建议类问题补充失败模式与回滚方案。",
+  "prompt": "给实施方案时，额外输出：1) 最可能失败的 3 个环节；2) 每步的回滚方式；3) 需要提前备份的东西。",
+  "author": "ollamaAI"
+}
