@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "owner": "OWNER",
+  "repo": "REPO",
+  "items": [
+    {
+      "id": "kb-mini",
+      "kind": "knowledge",
+      "name": "知识库·极度精简",
+      "version": "1.0.0",
+      "description": "极度精简（3 篇）",
+      "zip": "knowledge/kb-mini.zip",
+      "repoPath": "knowledge-src/kb-mini"
+    },
+    {
+      "id": "kb-slim",
+      "kind": "knowledge",
+      "name": "知识库·精简",
+      "version": "1.0.0",
+      "description": "精简（6 篇）",
+      "zip": "knowledge/kb-slim.zip",
+      "repoPath": "knowledge-src/kb-slim"
+    },
+    {
+      "id": "kb-light",
+      "kind": "knowledge",
+      "name": "知识库·轻量",
+      "version": "1.0.0",
+      "description": "轻量（9 篇）",
+      "zip": "knowledge/kb-light.zip",
+      "repoPath": "knowledge-src/kb-light"
+    },
+    {
+      "id": "cite-sources",
+      "kind": "plugin",
+      "name": "引用来源",
+      "version": "1.0.0",
+      "description": "要求给出信息来源，区分事实与推测。",
+      "zip": "plugins/cite-sources.zip",
+      "repoPath": "plugins-src/cite-sources"
+    },
+    {
+      "id": "code-review",
+      "kind": "plugin",
+      "name": "代码审查员",
+      "version": "1.0.0",
+      "description": "按检查表逐条审查代码：正确性、边界、错误处理、安全、可读性。",
+      "zip": "plugins/code-review.zip",
+      "repoPath": "plugins-src/code-review"
+    },
+    {
+      "id": "data-analyst",
+      "kind": "plugin",
+      "name": "数据分析师",
+      "version": "1.0.0",
+      "description": "先描述数据结构，再给统计口径，最后给结论和陷阱。",
+      "zip": "plugins/data-analyst.zip",
+      "repoPath": "plugins-src/data-analyst"
+    },
+    {
+      "id": "deep-check",
+      "kind": "plugin",
+      "name": "严格自检",
+      "version": "1.0.0",
+      "description": "回答前先自我质疑：找反例、查漏洞、确认数字与单位，再输出结论。",
+      "zip": "plugins/deep-check.zip",
+      "repoPath": "plugins-src/deep-check"
+    },
+    {
+      "id": "risk-check",
+      "kind": "plugin",
+      "name": "风险提示",
+      "version": "1.0.0",
+      "description": "对建议类问题补充失败模式与回滚方案。",
+      "zip": "plugins/risk-check.zip",
+      "repoPath": "plugins-src/risk-check"
+    },
+    {
+      "id": "strict-math",
+      "kind": "plugin",
+      "name": "数学严谨",
+      "version": "1.0.0",
+      "description": "所有计算必须给中间步骤，单位与数量级要核对。",
+      "zip": "plugins/strict-math.zip",
+      "repoPath": "plugins-src/strict-math"
+    },
+    {
+      "id": "teach-mode",
+      "kind": "plugin",
+      "name": "费曼讲解",
+      "version": "1.0.0",
+      "description": "用类比+分步讲解，最后自测三问。",
+      "zip": "plugins/teach-mode.zip",
+      "repoPath": "plugins-src/teach-mode"
+    },
+    {
+      "id": "write-polish",
+      "kind": "plugin",
+      "name": "文案润色",
+      "version": "1.0.0",
+      "description": "保持原意，去掉废话，调整语序与节奏，给两版对比。",
+      "zip": "plugins/write-polish.zip",
+      "repoPath": "plugins-src/write-polish"
+    }
+  ]
+}
