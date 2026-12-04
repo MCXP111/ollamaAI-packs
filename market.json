@@ -49,6 +49,15 @@
       "repoPath": "knowledge-src/kb-full"
     },
     {
+      "id": "api-doc",
+      "kind": "plugin",
+      "name": "接口文档",
+      "version": "1.0.0",
+      "description": "生成含入参出参错误码的接口文档。",
+      "zip": "plugins/api-doc.zip",
+      "repoPath": "plugins-src/api-doc"
+    },
+    {
       "id": "cite-sources",
       "kind": "plugin",
       "name": "引用来源",
@@ -76,6 +85,24 @@
       "repoPath": "plugins-src/data-analyst"
     },
     {
+      "id": "data-story",
+      "kind": "plugin",
+      "name": "数据叙事",
+      "version": "1.0.0",
+      "description": "把指标变化讲成有因果的结论，不堆数字。",
+      "zip": "plugins/data-story.zip",
+      "repoPath": "plugins-src/data-story"
+    },
+    {
+      "id": "debug-buddy",
+      "kind": "plugin",
+      "name": "报错定位",
+      "version": "1.0.0",
+      "description": "从报错文本推断成因，给最小验证步骤。",
+      "zip": "plugins/debug-buddy.zip",
+      "repoPath": "plugins-src/debug-buddy"
+    },
+    {
       "id": "deep-check",
       "kind": "plugin",
       "name": "严格自检",
@@ -85,6 +112,24 @@
       "repoPath": "plugins-src/deep-check"
     },
     {
+      "id": "meeting-minutes",
+      "kind": "plugin",
+      "name": "会议纪要",
+      "version": "1.0.0",
+      "description": "从流水记录里提炼决议、待办、负责人、截止时间。",
+      "zip": "plugins/meeting-minutes.zip",
+      "repoPath": "plugins-src/meeting-minutes"
+    },
+    {
+      "id": "resume-polish",
+      "kind": "plugin",
+      "name": "简历优化",
+      "version": "1.0.0",
+      "description": "把职责描述改成带结果的成就句，压缩到一行。",
+      "zip": "plugins/resume-polish.zip",
+      "repoPath": "plugins-src/resume-polish"
+    },
+    {
       "id": "risk-check",
       "kind": "plugin",
       "name": "风险提示",
@@ -92,6 +137,15 @@
       "description": "对建议类问题补充失败模式与回滚方案。",
       "zip": "plugins/risk-check.zip",
       "repoPath": "plugins-src/risk-check"
+    },
+    {
+      "id": "sql-optimizer",
+      "kind": "plugin",
+      "name": "SQL 优化",
+      "version": "1.0.0",
+      "description": "看执行计划思路，给索引与改写建议。",
+      "zip": "plugins/sql-optimizer.zip",
+      "repoPath": "plugins-src/sql-optimizer"
     },
     {
       "id": "strict-math",
@@ -110,6 +164,42 @@
       "description": "用类比+分步讲解，最后自测三问。",
       "zip": "plugins/teach-mode.zip",
       "repoPath": "plugins-src/teach-mode"
+    },
+    {
+      "id": "test-cases",
+      "kind": "plugin",
+      "name": "测试用例",
+      "version": "1.0.0",
+      "description": "按正常/边界/异常/并发四类出用例表。",
+      "zip": "plugins/test-cases.zip",
+      "repoPath": "plugins-src/test-cases"
+    },
+    {
+      "id": "translator",
+      "kind": "plugin",
+      "name": "中英互译",
+      "version": "1.0.0",
+      "description": "保留语气与术语，给直译和地道两版。",
+      "zip": "plugins/translator.zip",
+      "repoPath": "plugins-src/translator"
+    },
+    {
+      "id": "ui-review",
+      "kind": "plugin",
+      "name": "界面评审",
+      "version": "1.0.0",
+      "description": "从信息层级、对齐、一致性、可达性四方面挑毛病。",
+      "zip": "plugins/ui-review.zip",
+      "repoPath": "plugins-src/ui-review"
+    },
+    {
+      "id": "weekly-report",
+      "kind": "plugin",
+      "name": "周报助手",
+      "version": "1.0.0",
+      "description": "按\"结果-过程-风险-下周\"四段写，突出数字。",
+      "zip": "plugins/weekly-report.zip",
+      "repoPath": "plugins-src/weekly-report"
     },
     {
       "id": "write-polish",
