@@ -1,61 +1,15 @@
 {
-  "version": 1,
-  "owner": "OWNER",
-  "repo": "REPO",
+  "version": 4,
+  "owner": "MCXP111",
+  "repo": "ollamaAI-packs",
   "items": [
-    {
-      "id": "kb-mini",
-      "kind": "knowledge",
-      "name": "知识库·极度精简",
-      "version": "1.0.0",
-      "description": "极度精简（3 篇）",
-      "zip": "knowledge/kb-mini.zip",
-      "repoPath": "knowledge-src/kb-mini"
-    },
-    {
-      "id": "kb-slim",
-      "kind": "knowledge",
-      "name": "知识库·精简",
-      "version": "1.0.0",
-      "description": "精简（6 篇）",
-      "zip": "knowledge/kb-slim.zip",
-      "repoPath": "knowledge-src/kb-slim"
-    },
-    {
-      "id": "kb-light",
-      "kind": "knowledge",
-      "name": "知识库·轻量",
-      "version": "1.0.0",
-      "description": "轻量（9 篇）",
-      "zip": "knowledge/kb-light.zip",
-      "repoPath": "knowledge-src/kb-light"
-    },
-    {
-      "id": "kb-normal",
-      "kind": "knowledge",
-      "name": "知识库·正常量",
-      "version": "1.0.0",
-      "description": "正常量（15 篇）",
-      "zip": "knowledge/kb-normal.zip",
-      "repoPath": "knowledge-src/kb-normal"
-    },
-    {
-      "id": "kb-full",
-      "kind": "knowledge",
-      "name": "知识库·完整",
-      "version": "1.0.0",
-      "description": "完整（21 篇）",
-      "zip": "knowledge/kb-full.zip",
-      "repoPath": "knowledge-src/kb-full"
-    },
     {
       "id": "api-doc",
       "kind": "plugin",
       "name": "接口文档",
       "version": "1.0.0",
       "description": "生成含入参出参错误码的接口文档。",
-      "zip": "plugins/api-doc.zip",
-      "repoPath": "plugins-src/api-doc"
+      "zip": "plugins/api-doc.zip"
     },
     {
       "id": "api-tester",
@@ -63,8 +17,23 @@
       "name": "接口测试助手",
       "version": "1.0.0",
       "description": "给接口生成 curl 与边界用例。",
-      "zip": "plugins/api-tester.zip",
-      "repoPath": "plugins-src/api-tester"
+      "zip": "plugins/api-tester.zip"
+    },
+    {
+      "id": "bug-report",
+      "kind": "plugin",
+      "name": "缺陷报告",
+      "version": "1.0.0",
+      "description": "按复现步骤、期望、实际、环境影响写缺陷单。",
+      "zip": "plugins/bug-report.zip"
+    },
+    {
+      "id": "checklist",
+      "kind": "plugin",
+      "name": "检查清单",
+      "version": "1.0.0",
+      "description": "把任务拆成可勾选的核查项。",
+      "zip": "plugins/checklist.zip"
     },
     {
       "id": "cite-sources",
@@ -72,8 +41,7 @@
       "name": "引用来源",
       "version": "1.0.0",
       "description": "要求给出信息来源，区分事实与推测。",
-      "zip": "plugins/cite-sources.zip",
-      "repoPath": "plugins-src/cite-sources"
+      "zip": "plugins/cite-sources.zip"
     },
     {
       "id": "code-review",
@@ -81,8 +49,7 @@
       "name": "代码审查员",
       "version": "1.0.0",
       "description": "按检查表逐条审查代码：正确性、边界、错误处理、安全、可读性。",
-      "zip": "plugins/code-review.zip",
-      "repoPath": "plugins-src/code-review"
+      "zip": "plugins/code-review.zip"
     },
     {
       "id": "data-analyst",
@@ -90,8 +57,7 @@
       "name": "数据分析师",
       "version": "1.0.0",
       "description": "先描述数据结构，再给统计口径，最后给结论和陷阱。",
-      "zip": "plugins/data-analyst.zip",
-      "repoPath": "plugins-src/data-analyst"
+      "zip": "plugins/data-analyst.zip"
     },
     {
       "id": "data-story",
@@ -99,8 +65,7 @@
       "name": "数据叙事",
       "version": "1.0.0",
       "description": "把指标变化讲成有因果的结论，不堆数字。",
-      "zip": "plugins/data-story.zip",
-      "repoPath": "plugins-src/data-story"
+      "zip": "plugins/data-story.zip"
     },
     {
       "id": "debate",
@@ -108,8 +73,7 @@
       "name": "正反辩论",
       "version": "1.0.0",
       "description": "同一问题给出正反两方最强论证。",
-      "zip": "plugins/debate.zip",
-      "repoPath": "plugins-src/debate"
+      "zip": "plugins/debate.zip"
     },
     {
       "id": "debug-buddy",
@@ -117,8 +81,7 @@
       "name": "报错定位",
       "version": "1.0.0",
       "description": "从报错文本推断成因，给最小验证步骤。",
-      "zip": "plugins/debug-buddy.zip",
-      "repoPath": "plugins-src/debug-buddy"
+      "zip": "plugins/debug-buddy.zip"
     },
     {
       "id": "deep-check",
@@ -126,8 +89,7 @@
       "name": "严格自检",
       "version": "1.0.0",
       "description": "回答前先自我质疑：找反例、查漏洞、确认数字与单位，再输出结论。",
-      "zip": "plugins/deep-check.zip",
-      "repoPath": "plugins-src/deep-check"
+      "zip": "plugins/deep-check.zip"
     },
     {
       "id": "email-writer",
@@ -135,8 +97,7 @@
       "name": "商务邮件",
       "version": "1.0.0",
       "description": "按场景写正式商务邮件。",
-      "zip": "plugins/email-writer.zip",
-      "repoPath": "plugins-src/email-writer"
+      "zip": "plugins/email-writer.zip"
     },
     {
       "id": "interview-coach",
@@ -144,8 +105,15 @@
       "name": "面试教练",
       "version": "1.0.0",
       "description": "模拟面试并逐条点评回答。",
-      "zip": "plugins/interview-coach.zip",
-      "repoPath": "plugins-src/interview-coach"
+      "zip": "plugins/interview-coach.zip"
+    },
+    {
+      "id": "keywords",
+      "kind": "plugin",
+      "name": "标签提取",
+      "version": "1.0.0",
+      "description": "提取主题词、实体、可检索标签。",
+      "zip": "plugins/keywords.zip"
     },
     {
       "id": "learning-plan",
@@ -153,8 +121,7 @@
       "name": "学习规划",
       "version": "1.0.0",
       "description": "按目标和时间生成可执行计划。",
-      "zip": "plugins/learning-plan.zip",
-      "repoPath": "plugins-src/learning-plan"
+      "zip": "plugins/learning-plan.zip"
     },
     {
       "id": "log-analyzer",
@@ -162,8 +129,7 @@
       "name": "日志分析",
       "version": "1.0.0",
       "description": "从日志中找异常模式与时间线。",
-      "zip": "plugins/log-analyzer.zip",
-      "repoPath": "plugins-src/log-analyzer"
+      "zip": "plugins/log-analyzer.zip"
     },
     {
       "id": "meeting-minutes",
@@ -171,8 +137,31 @@
       "name": "会议纪要",
       "version": "1.0.0",
       "description": "从流水记录里提炼决议、待办、负责人、截止时间。",
-      "zip": "plugins/meeting-minutes.zip",
-      "repoPath": "plugins-src/meeting-minutes"
+      "zip": "plugins/meeting-minutes.zip"
+    },
+    {
+      "id": "okr",
+      "kind": "plugin",
+      "name": "OKR 拆解",
+      "version": "1.0.0",
+      "description": "把目标拆成可量化关键结果与行动。",
+      "zip": "plugins/okr.zip"
+    },
+    {
+      "id": "outline",
+      "kind": "plugin",
+      "name": "文章大纲",
+      "version": "1.0.0",
+      "description": "按目标读者给分层大纲。",
+      "zip": "plugins/outline.zip"
+    },
+    {
+      "id": "persona",
+      "kind": "plugin",
+      "name": "角色扮演",
+      "version": "1.0.0",
+      "description": "按指定角色语气作答，保持事实准确。",
+      "zip": "plugins/persona.zip"
     },
     {
       "id": "product-review",
@@ -180,8 +169,31 @@
       "name": "产品评审",
       "version": "1.0.0",
       "description": "从用户价值、成本、风险三方面评审需求。",
-      "zip": "plugins/product-review.zip",
-      "repoPath": "plugins-src/product-review"
+      "zip": "plugins/product-review.zip"
+    },
+    {
+      "id": "prompt-fixer",
+      "kind": "plugin",
+      "name": "提示词优化",
+      "version": "1.0.0",
+      "description": "把模糊指令改成可执行提示词。",
+      "zip": "plugins/prompt-fixer.zip"
+    },
+    {
+      "id": "quiz",
+      "kind": "plugin",
+      "name": "出题测验",
+      "version": "1.0.0",
+      "description": "根据材料生成选择题与简答题，附答案。",
+      "zip": "plugins/quiz.zip"
+    },
+    {
+      "id": "release-note",
+      "kind": "plugin",
+      "name": "发布说明",
+      "version": "1.0.0",
+      "description": "面向用户写变更、影响与升级注意。",
+      "zip": "plugins/release-note.zip"
     },
     {
       "id": "resume-polish",
@@ -189,8 +201,15 @@
       "name": "简历优化",
       "version": "1.0.0",
       "description": "把职责描述改成带结果的成就句，压缩到一行。",
-      "zip": "plugins/resume-polish.zip",
-      "repoPath": "plugins-src/resume-polish"
+      "zip": "plugins/resume-polish.zip"
+    },
+    {
+      "id": "rewrite",
+      "kind": "plugin",
+      "name": "改写降重",
+      "version": "1.0.0",
+      "description": "换表达不换事实，给两版不同风格。",
+      "zip": "plugins/rewrite.zip"
     },
     {
       "id": "risk-check",
@@ -198,8 +217,15 @@
       "name": "风险提示",
       "version": "1.0.0",
       "description": "对建议类问题补充失败模式与回滚方案。",
-      "zip": "plugins/risk-check.zip",
-      "repoPath": "plugins-src/risk-check"
+      "zip": "plugins/risk-check.zip"
+    },
+    {
+      "id": "risk-register",
+      "kind": "plugin",
+      "name": "风险登记",
+      "version": "1.0.0",
+      "description": "列风险、概率、影响、应对与责任人。",
+      "zip": "plugins/risk-register.zip"
     },
     {
       "id": "slide-outline",
@@ -207,8 +233,7 @@
       "name": "PPT大纲",
       "version": "1.0.0",
       "description": "把材料变成有逻辑的 PPT 大纲。",
-      "zip": "plugins/slide-outline.zip",
-      "repoPath": "plugins-src/slide-outline"
+      "zip": "plugins/slide-outline.zip"
     },
     {
       "id": "sql-explain",
@@ -216,8 +241,7 @@
       "name": "SQL解释器",
       "version": "1.0.0",
       "description": "把复杂查询拆成一步步人话解释。",
-      "zip": "plugins/sql-explain.zip",
-      "repoPath": "plugins-src/sql-explain"
+      "zip": "plugins/sql-explain.zip"
     },
     {
       "id": "sql-optimizer",
@@ -225,8 +249,7 @@
       "name": "SQL 优化",
       "version": "1.0.0",
       "description": "看执行计划思路，给索引与改写建议。",
-      "zip": "plugins/sql-optimizer.zip",
-      "repoPath": "plugins-src/sql-optimizer"
+      "zip": "plugins/sql-optimizer.zip"
     },
     {
       "id": "storyteller",
@@ -234,8 +257,7 @@
       "name": "故事化讲解",
       "version": "1.0.0",
       "description": "把枯燥内容讲成有画面的小故事。",
-      "zip": "plugins/storyteller.zip",
-      "repoPath": "plugins-src/storyteller"
+      "zip": "plugins/storyteller.zip"
     },
     {
       "id": "strict-math",
@@ -243,8 +265,15 @@
       "name": "数学严谨",
       "version": "1.0.0",
       "description": "所有计算必须给中间步骤，单位与数量级要核对。",
-      "zip": "plugins/strict-math.zip",
-      "repoPath": "plugins-src/strict-math"
+      "zip": "plugins/strict-math.zip"
+    },
+    {
+      "id": "summarizer",
+      "kind": "plugin",
+      "name": "长文摘要",
+      "version": "1.0.0",
+      "description": "三段式摘要：结论、要点、待办。",
+      "zip": "plugins/summarizer.zip"
     },
     {
       "id": "teach-mode",
@@ -252,8 +281,7 @@
       "name": "费曼讲解",
       "version": "1.0.0",
       "description": "用类比+分步讲解，最后自测三问。",
-      "zip": "plugins/teach-mode.zip",
-      "repoPath": "plugins-src/teach-mode"
+      "zip": "plugins/teach-mode.zip"
     },
     {
       "id": "test-cases",
@@ -261,8 +289,7 @@
       "name": "测试用例",
       "version": "1.0.0",
       "description": "按正常/边界/异常/并发四类出用例表。",
-      "zip": "plugins/test-cases.zip",
-      "repoPath": "plugins-src/test-cases"
+      "zip": "plugins/test-cases.zip"
     },
     {
       "id": "translator",
@@ -270,8 +297,7 @@
       "name": "中英互译",
       "version": "1.0.0",
       "description": "保留语气与术语，给直译和地道两版。",
-      "zip": "plugins/translator.zip",
-      "repoPath": "plugins-src/translator"
+      "zip": "plugins/translator.zip"
     },
     {
       "id": "ui-review",
@@ -279,8 +305,23 @@
       "name": "界面评审",
       "version": "1.0.0",
       "description": "从信息层级、对齐、一致性、可达性四方面挑毛病。",
-      "zip": "plugins/ui-review.zip",
-      "repoPath": "plugins-src/ui-review"
+      "zip": "plugins/ui-review.zip"
+    },
+    {
+      "id": "user-story",
+      "kind": "plugin",
+      "name": "用户故事",
+      "version": "1.0.0",
+      "description": "拆成 As a…I want…So that… 与验收标准。",
+      "zip": "plugins/user-story.zip"
+    },
+    {
+      "id": "viz-advisor",
+      "kind": "plugin",
+      "name": "图表建议",
+      "version": "1.0.0",
+      "description": "根据数据关系推荐图表并说明理由。",
+      "zip": "plugins/viz-advisor.zip"
     },
     {
       "id": "weekly-report",
@@ -288,8 +329,7 @@
       "name": "周报助手",
       "version": "1.0.0",
       "description": "按\"结果-过程-风险-下周\"四段写，突出数字。",
-      "zip": "plugins/weekly-report.zip",
-      "repoPath": "plugins-src/weekly-report"
+      "zip": "plugins/weekly-report.zip"
     },
     {
       "id": "write-polish",
@@ -297,8 +337,7 @@
       "name": "文案润色",
       "version": "1.0.0",
       "description": "保持原意，去掉废话，调整语序与节奏，给两版对比。",
-      "zip": "plugins/write-polish.zip",
-      "repoPath": "plugins-src/write-polish"
+      "zip": "plugins/write-polish.zip"
     }
   ]
 }
