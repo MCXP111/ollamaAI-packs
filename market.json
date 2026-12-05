@@ -1,53 +1,8 @@
 {
-  "version": 1,
-  "owner": "OWNER",
-  "repo": "REPO",
+  "version": 3,
+  "owner": "MCXP111",
+  "repo": "ollamaAI-packs",
   "items": [
-    {
-      "id": "kb-mini",
-      "kind": "knowledge",
-      "name": "知识库·极度精简",
-      "version": "1.0.0",
-      "description": "极度精简（3 篇）",
-      "zip": "knowledge/kb-mini.zip",
-      "repoPath": "knowledge-src/kb-mini"
-    },
-    {
-      "id": "kb-slim",
-      "kind": "knowledge",
-      "name": "知识库·精简",
-      "version": "1.0.0",
-      "description": "精简（6 篇）",
-      "zip": "knowledge/kb-slim.zip",
-      "repoPath": "knowledge-src/kb-slim"
-    },
-    {
-      "id": "kb-light",
-      "kind": "knowledge",
-      "name": "知识库·轻量",
-      "version": "1.0.0",
-      "description": "轻量（9 篇）",
-      "zip": "knowledge/kb-light.zip",
-      "repoPath": "knowledge-src/kb-light"
-    },
-    {
-      "id": "kb-normal",
-      "kind": "knowledge",
-      "name": "知识库·正常量",
-      "version": "1.0.0",
-      "description": "正常量（15 篇）",
-      "zip": "knowledge/kb-normal.zip",
-      "repoPath": "knowledge-src/kb-normal"
-    },
-    {
-      "id": "kb-full",
-      "kind": "knowledge",
-      "name": "知识库·完整",
-      "version": "1.0.0",
-      "description": "完整（21 篇）",
-      "zip": "knowledge/kb-full.zip",
-      "repoPath": "knowledge-src/kb-full"
-    },
     {
       "id": "api-doc",
       "kind": "plugin",
@@ -209,6 +164,62 @@
       "description": "保持原意，去掉废话，调整语序与节奏，给两版对比。",
       "zip": "plugins/write-polish.zip",
       "repoPath": "plugins-src/write-polish"
+    },
+    {
+      "id": "kbx-coding",
+      "kind": "kb-ext",
+      "name": "编程速查包",
+      "version": "1.0.0",
+      "description": "Python / JS / SQL / 正则 / 调试",
+      "zip": "kb-ext/coding.zip"
+    },
+    {
+      "id": "kbx-office",
+      "kind": "kb-ext",
+      "name": "办公自动化包",
+      "version": "1.0.0",
+      "description": "Excel / Word / PPT / 邮件",
+      "zip": "kb-ext/office.zip"
+    },
+    {
+      "id": "kbx-study",
+      "kind": "kb-ext",
+      "name": "学习提升包",
+      "version": "1.0.0",
+      "description": "费曼、知识管理、刻意练习",
+      "zip": "kb-ext/study.zip"
+    },
+    {
+      "id": "kbx-writing",
+      "kind": "kb-ext",
+      "name": "写作表达包",
+      "version": "1.0.0",
+      "description": "结构、去废话、标题",
+      "zip": "kb-ext/writing.zip"
+    },
+    {
+      "id": "kbx-legal",
+      "kind": "kb-ext",
+      "name": "合同常识包",
+      "version": "1.0.0",
+      "description": "常见条款与风险提示（非法律意见）",
+      "zip": "kb-ext/legal.zip"
+    },
+    {
+      "id": "tkx-office-suite",
+      "kind": "tk-ext",
+      "name": "办公文档增强",
+      "version": "1.0.0",
+      "description": "Word/Excel/PDF 批处理说明与模板",
+      "zip": "tk-ext/office-suite.zip"
+    },
+    {
+      "id": "tkx-data-toolbox",
+      "kind": "tk-ext",
+      "name": "数据处理工具箱",
+      "version": "1.0.0",
+      "description": "清洗脚本、校验规则、报表模板",
+      "zip": "tk-ext/data-toolbox.zip"
     }
   ]
 }
