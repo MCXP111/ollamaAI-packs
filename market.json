@@ -1,8 +1,53 @@
 {
-  "version": 3,
-  "owner": "MCXP111",
-  "repo": "ollamaAI-packs",
+  "version": 1,
+  "owner": "OWNER",
+  "repo": "REPO",
   "items": [
+    {
+      "id": "kb-mini",
+      "kind": "knowledge",
+      "name": "知识库·极度精简",
+      "version": "1.0.0",
+      "description": "极度精简（3 篇）",
+      "zip": "knowledge/kb-mini.zip",
+      "repoPath": "knowledge-src/kb-mini"
+    },
+    {
+      "id": "kb-slim",
+      "kind": "knowledge",
+      "name": "知识库·精简",
+      "version": "1.0.0",
+      "description": "精简（6 篇）",
+      "zip": "knowledge/kb-slim.zip",
+      "repoPath": "knowledge-src/kb-slim"
+    },
+    {
+      "id": "kb-light",
+      "kind": "knowledge",
+      "name": "知识库·轻量",
+      "version": "1.0.0",
+      "description": "轻量（9 篇）",
+      "zip": "knowledge/kb-light.zip",
+      "repoPath": "knowledge-src/kb-light"
+    },
+    {
+      "id": "kb-normal",
+      "kind": "knowledge",
+      "name": "知识库·正常量",
+      "version": "1.0.0",
+      "description": "正常量（15 篇）",
+      "zip": "knowledge/kb-normal.zip",
+      "repoPath": "knowledge-src/kb-normal"
+    },
+    {
+      "id": "kb-full",
+      "kind": "knowledge",
+      "name": "知识库·完整",
+      "version": "1.0.0",
+      "description": "完整（21 篇）",
+      "zip": "knowledge/kb-full.zip",
+      "repoPath": "knowledge-src/kb-full"
+    },
     {
       "id": "api-doc",
       "kind": "plugin",
@@ -11,6 +56,15 @@
       "description": "生成含入参出参错误码的接口文档。",
       "zip": "plugins/api-doc.zip",
       "repoPath": "plugins-src/api-doc"
+    },
+    {
+      "id": "api-tester",
+      "kind": "plugin",
+      "name": "接口测试助手",
+      "version": "1.0.0",
+      "description": "给接口生成 curl 与边界用例。",
+      "zip": "plugins/api-tester.zip",
+      "repoPath": "plugins-src/api-tester"
     },
     {
       "id": "cite-sources",
@@ -49,6 +103,15 @@
       "repoPath": "plugins-src/data-story"
     },
     {
+      "id": "debate",
+      "kind": "plugin",
+      "name": "正反辩论",
+      "version": "1.0.0",
+      "description": "同一问题给出正反两方最强论证。",
+      "zip": "plugins/debate.zip",
+      "repoPath": "plugins-src/debate"
+    },
+    {
       "id": "debug-buddy",
       "kind": "plugin",
       "name": "报错定位",
@@ -67,6 +130,42 @@
       "repoPath": "plugins-src/deep-check"
     },
     {
+      "id": "email-writer",
+      "kind": "plugin",
+      "name": "商务邮件",
+      "version": "1.0.0",
+      "description": "按场景写正式商务邮件。",
+      "zip": "plugins/email-writer.zip",
+      "repoPath": "plugins-src/email-writer"
+    },
+    {
+      "id": "interview-coach",
+      "kind": "plugin",
+      "name": "面试教练",
+      "version": "1.0.0",
+      "description": "模拟面试并逐条点评回答。",
+      "zip": "plugins/interview-coach.zip",
+      "repoPath": "plugins-src/interview-coach"
+    },
+    {
+      "id": "learning-plan",
+      "kind": "plugin",
+      "name": "学习规划",
+      "version": "1.0.0",
+      "description": "按目标和时间生成可执行计划。",
+      "zip": "plugins/learning-plan.zip",
+      "repoPath": "plugins-src/learning-plan"
+    },
+    {
+      "id": "log-analyzer",
+      "kind": "plugin",
+      "name": "日志分析",
+      "version": "1.0.0",
+      "description": "从日志中找异常模式与时间线。",
+      "zip": "plugins/log-analyzer.zip",
+      "repoPath": "plugins-src/log-analyzer"
+    },
+    {
       "id": "meeting-minutes",
       "kind": "plugin",
       "name": "会议纪要",
@@ -74,6 +173,15 @@
       "description": "从流水记录里提炼决议、待办、负责人、截止时间。",
       "zip": "plugins/meeting-minutes.zip",
       "repoPath": "plugins-src/meeting-minutes"
+    },
+    {
+      "id": "product-review",
+      "kind": "plugin",
+      "name": "产品评审",
+      "version": "1.0.0",
+      "description": "从用户价值、成本、风险三方面评审需求。",
+      "zip": "plugins/product-review.zip",
+      "repoPath": "plugins-src/product-review"
     },
     {
       "id": "resume-polish",
@@ -94,6 +202,24 @@
       "repoPath": "plugins-src/risk-check"
     },
     {
+      "id": "slide-outline",
+      "kind": "plugin",
+      "name": "PPT大纲",
+      "version": "1.0.0",
+      "description": "把材料变成有逻辑的 PPT 大纲。",
+      "zip": "plugins/slide-outline.zip",
+      "repoPath": "plugins-src/slide-outline"
+    },
+    {
+      "id": "sql-explain",
+      "kind": "plugin",
+      "name": "SQL解释器",
+      "version": "1.0.0",
+      "description": "把复杂查询拆成一步步人话解释。",
+      "zip": "plugins/sql-explain.zip",
+      "repoPath": "plugins-src/sql-explain"
+    },
+    {
       "id": "sql-optimizer",
       "kind": "plugin",
       "name": "SQL 优化",
@@ -101,6 +227,15 @@
       "description": "看执行计划思路，给索引与改写建议。",
       "zip": "plugins/sql-optimizer.zip",
       "repoPath": "plugins-src/sql-optimizer"
+    },
+    {
+      "id": "storyteller",
+      "kind": "plugin",
+      "name": "故事化讲解",
+      "version": "1.0.0",
+      "description": "把枯燥内容讲成有画面的小故事。",
+      "zip": "plugins/storyteller.zip",
+      "repoPath": "plugins-src/storyteller"
     },
     {
       "id": "strict-math",
@@ -164,62 +299,6 @@
       "description": "保持原意，去掉废话，调整语序与节奏，给两版对比。",
       "zip": "plugins/write-polish.zip",
       "repoPath": "plugins-src/write-polish"
-    },
-    {
-      "id": "kbx-coding",
-      "kind": "kb-ext",
-      "name": "编程速查包",
-      "version": "1.0.0",
-      "description": "Python / JS / SQL / 正则 / 调试",
-      "zip": "kb-ext/coding.zip"
-    },
-    {
-      "id": "kbx-office",
-      "kind": "kb-ext",
-      "name": "办公自动化包",
-      "version": "1.0.0",
-      "description": "Excel / Word / PPT / 邮件",
-      "zip": "kb-ext/office.zip"
-    },
-    {
-      "id": "kbx-study",
-      "kind": "kb-ext",
-      "name": "学习提升包",
-      "version": "1.0.0",
-      "description": "费曼、知识管理、刻意练习",
-      "zip": "kb-ext/study.zip"
-    },
-    {
-      "id": "kbx-writing",
-      "kind": "kb-ext",
-      "name": "写作表达包",
-      "version": "1.0.0",
-      "description": "结构、去废话、标题",
-      "zip": "kb-ext/writing.zip"
-    },
-    {
-      "id": "kbx-legal",
-      "kind": "kb-ext",
-      "name": "合同常识包",
-      "version": "1.0.0",
-      "description": "常见条款与风险提示（非法律意见）",
-      "zip": "kb-ext/legal.zip"
-    },
-    {
-      "id": "tkx-office-suite",
-      "kind": "tk-ext",
-      "name": "办公文档增强",
-      "version": "1.0.0",
-      "description": "Word/Excel/PDF 批处理说明与模板",
-      "zip": "tk-ext/office-suite.zip"
-    },
-    {
-      "id": "tkx-data-toolbox",
-      "kind": "tk-ext",
-      "name": "数据处理工具箱",
-      "version": "1.0.0",
-      "description": "清洗脚本、校验规则、报表模板",
-      "zip": "tk-ext/data-toolbox.zip"
     }
   ]
 }
